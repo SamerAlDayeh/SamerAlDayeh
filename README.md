@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./اسم-الصورة.png" alt="Eng. Samer Al Dayeh - React Developer" width="100%" />
+</p>
+
 # 👋 Hi, I'm Eng. Samer Al Dayeh
 
 ### React Developer | Front-End Developer
