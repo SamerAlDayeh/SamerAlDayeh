@@ -34,7 +34,6 @@ My personal portfolio showcasing my web development projects, technical skills, 
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=ffffff" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=ffffff" alt="CSS3" />
 </p>
----
 
 ## 💼 Featured Projects
 
