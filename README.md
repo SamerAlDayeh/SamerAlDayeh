@@ -67,15 +67,21 @@ Official website for Afaaq Al Hayat Charity Association.
 
 ---
 
-## 📊 GitHub Profile
+## 📊 GitHub Statistics
 
-\<p>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=SamerAlDayeh&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=SamerAlDayeh\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" />
-\</p>
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=SamerAlDayeh&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="Samer's GitHub Stats"
+  />
+</p>
 
-\<p>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SamerAlDayeh&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SamerAlDayeh\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
-\</p>
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamerAlDayeh&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Most Used Languages"
+  />
+</p>
 
 ---
 
