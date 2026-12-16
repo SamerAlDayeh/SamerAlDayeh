@@ -45,7 +45,7 @@ My personal portfolio showcasing my web development projects, technical skills, 
 
 A digital platform for a publishing house, providing an online presence and an accessible browsing experience.
 
-- 🌐 **Live Website:** [daralkhair.vercel.app](https://daralkhair.vercel.app/)
+- 🌐 **Live Website:** [daralkhair.vercel.app]((https://darulhayrnashron.com/))
 - 🔒 Source Code: Private Repository
 
 ### 2. Dar Al Sunnah – Publishing & Distribution
